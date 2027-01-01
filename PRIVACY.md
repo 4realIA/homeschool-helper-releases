@@ -1,6 +1,6 @@
 # Sparrow Schoolhouse privacy policy
 
-Last updated: December 25, 2026
+Last updated: December 26, 2026
 
 Sparrow Schoolhouse is a practice app for homeschool families, published by DMD4Life Tech LLC (shown as "dmd-dev" in the Microsoft Store). It was built so that a family's information stays in the family's home.
 
@@ -44,7 +44,7 @@ The app is meant to be set up by a parent and used by children with a parent's o
 
 Information stays on the device until you remove it.
 
-- **One child:** removing a child in Parent → Children hides that child. Their progress stays on the device.
+- **One child:** in Parent → Children, tap Remove, then "Delete for good". This erases the child's name, stars, practice results and written answers from the device. Hiding a child instead keeps their progress, so you can bring them back.
 - **Everything, on Android:** uninstall the app, or open Settings → Apps → Sparrow Schoolhouse → Storage → Clear data.
 - **Everything, on Windows:** uninstalling the Microsoft Store copy removes its information. The uninstaller for the downloaded copy offers to remove it.
 - **Everything, on Mac:** moving the app to the Trash leaves its information behind. To remove it too, delete the folder com.dmd-dev.homeschoolhelper in your Library's Application Support folder.
